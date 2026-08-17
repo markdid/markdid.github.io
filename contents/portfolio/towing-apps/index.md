@@ -1,31 +1,44 @@
 ---
-title: Towing Apps
-description: I created the GVWR and Payload apps available on iOS and Android
-date: 2021-08-01
+title: Towing Apps (GVWR & B&W Continuum)
+description: Cross-platform Flutter towing tools for Hall Logic — GVWR safety ratings, and the B&W Continuum Setup Assistant with a Dart FFI bridge to MATLAB-generated native algorithms.
+date: 2024-06-01
 template: portfolio
-technologies: ["ReactJS", "Expo", "Android", "Apple"] 
-image: ./unnamed.webp
+technologies: ["Flutter", "Dart", "Android", "Apple", "C++"]
+image: ./thumbnail.png
 ---
+
+Cross-platform Flutter apps for Hall Logic, shipped on both [Google Play](https://play.google.com/store/apps/developer?id=Hall+Logic&hl=en-us) and the App Store.
+
 [row]
 [col]
-![image](./unnamed.webp)
+![image](./gvwr_setup.webp)
 
-These were built using react native. 
-https://play.google.com/store/apps/developer?id=Hall+Logic&hl=en-us
+### GVWR
+[GVWR](https://play.google.com/store/apps/details?id=com.halllogic.android.towratings&hl=en_US) is a towing safety companion: enter truck and trailer ratings, cargo, and tongue weight, and the app calculates whether the setup stays within safe limits. Supports multiple saved setups and metric/imperial units.
 
-<!-- [/col]
+![image](./gvwr_weights.webp)
+[/col]
+[col]
+![image](./bw_hero.webp)
+
+### B&W Continuum Setup Assistant
+[B&W Trailer Hitches / Continuum](https://play.google.com/store/apps/details?id=com.halllogic.wdtool&hl=en_US) walks users through setting up a B&W Continuum weight-distribution hitch — measuring pitch with the phone, then guiding pump pressure to the optimum point.
+
+The hitch algorithm is MATLAB / Simulink codegen compiled to native C, called from Flutter through a **Dart FFI bridge** (`DynamicLibrary` on iOS/Android) so the same validated signal-conditioning and pitch math runs on-device during the guided adjustment flow.
+
+[/col]
 [/row]
+
 [row]
 [col]
-![image](./place_search.png)
-
+![image](./bw_start.png)
 [/col]
 [col]
-![image](./settings.png)
-
+![image](./bw_measurement.png)
 [/col]
-
 [col]
-The mobile app is built with react native expo with react-navigation. Features include a google maps fragment, filtering by ancestry family side, gender, etc, and a dynamic search function for all people and events in the database. The backend was built in Java with a SQL database.
+![image](./bw_pump.png)
 [/col]
-[/row] -->
+[/row]
+
+Built with Flutter and Dart for iOS and Android, with native C generated from MATLAB for the Continuum measurement pipeline.

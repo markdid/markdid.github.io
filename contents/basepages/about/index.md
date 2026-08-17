@@ -8,20 +8,24 @@ image: ./strollin.png
 ####Why does this site exist??
 I'm wondering the same thing. For one because I wanted to try out gatsby js. Also becuase it's the hip thing to do.
 
-I'm currently a computer science student at BYU. I work as a web developer using mostly React js, Node, Express js and feathers js. I've been programming for about 8 years but only started web development in late 2018. If you want to hire me, send me an email at contact@markdid.com
+I'm a software engineer focused on Flutter mobile apps and full-stack product work. Recent projects include AI matchmaking at Sitch and cross-platform towing tools at Hall Logic. If you want to hire me, send me an email at contact@markdid.com
 
 
 
 ## EXPERIENCE
 ***
 
-##### Software Engineer - Hall Labs
+##### Software Engineer - Sitch (Unusual Circumstances)
 
-Provo, Utah — July 2020 - Present
+Building Sitch, an AI matchmaking and dating app ([iOS](https://apps.apple.com/us/app/sitch-matchmaking-and-dating/id6478976426) / [download](https://download.joinsitch.com/)). Flutter client with a Django / Python backend.
+- Owned end to end: user-to-user chat, the LLM matchmaker chatbot (main intro flow), and onboarding.
 
-- Developing software solutions at Hall Labs. Created GVWR, the truck and trailer towing tool as well as the "Payload" Truck Load Calculator available on iOS and Android. Built with React Native.
-Developing updates for BetterWeigh - Mobile Towing Scale on iOS in Swift.
-- Creating new hardware solutions for mobile towing scales on commercial vehicles as a systems engineer. Experience with embedded systems, electronic circuits, and C programming.
+##### Software Engineer - Hall Labs / Hall Logic
+
+Provo, Utah — July 2020 —
+
+- Built GVWR and the B&W Continuum Setup Assistant for iOS and Android in Flutter. Continuum includes a Dart FFI bridge to MATLAB-generated native hitch algorithms.
+- Hardware-adjacent mobile and systems software for towing products; experience with embedded systems, electronic circuits, and C programming.
 
 ##### Web Developer - BYU Law School
 
